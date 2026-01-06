@@ -1,0 +1,14 @@
+{
+  "name": "@simplr/compiler",
+  "version": "0.1.0",
+  "description": "Compilers for Simplr to React and Angular",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "@simplr/core": "workspace:*"
+  }
+}

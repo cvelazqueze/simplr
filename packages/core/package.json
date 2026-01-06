@@ -1,0 +1,12 @@
+{
+  "name": "@simplr/core",
+  "version": "0.1.0",
+  "description": "Core parsing, validation, and model for Simplr",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {}
+}

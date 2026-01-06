@@ -1,0 +1,35 @@
+component Counter {
+  props {
+    initialValue: number
+  }
+  
+  state {
+    count = 0
+  }
+  
+  events {
+    increment
+    decrement
+  }
+  
+  on increment {
+    // Increment logic would go here
+  }
+  
+  on decrement {
+    // Decrement logic would go here
+  }
+  
+  view {
+    <div>
+      <h1>Counter: {count}</h1>
+      <button onClick="handleIncrement">+</button>
+      <button onClick="handleDecrement">-</button>
+    </div>
+  }
+  
+  style {
+    padding: 20px
+    text-align: center
+  }
+}

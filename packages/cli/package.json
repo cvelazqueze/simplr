@@ -1,0 +1,22 @@
+{
+  "name": "@simplr/cli",
+  "version": "0.1.0",
+  "description": "Command-line interface for Simplr",
+  "bin": {
+    "simplr": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "@simplr/core": "workspace:*",
+    "@simplr/compiler": "workspace:*",
+    "@simplr/reverse": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}

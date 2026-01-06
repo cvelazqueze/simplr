@@ -1,0 +1,35 @@
+component UserCard {
+  props {
+    user: User
+    showEmail: boolean
+  }
+  
+  state {
+    isExpanded = false
+  }
+  
+  view {
+    <div class="user-card">
+      <h2>{user.name}</h2>
+      
+      when {showEmail} {
+        <p>Email: {user.email}</p>
+      }
+      
+      when {isExpanded} {
+        <div>
+          <p>Additional details...</p>
+        </div>
+      }
+      
+      <button onClick="handleToggle">Toggle</button>
+    </div>
+  }
+  
+  style {
+    border: 1px solid #ccc
+    border-radius: 8px
+    padding: 16px
+    margin: 8px
+  }
+}
